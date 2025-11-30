@@ -1,0 +1,1 @@
+Sample data provided for quick runs. See config/config.yaml to switch to full dataset.
